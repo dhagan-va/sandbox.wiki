@@ -93,8 +93,7 @@ jobs:
           path: memory_dump.dmp
 
 ----------
-
-`
+``
 # Use the official .NET SDK image for build
 FROM mcr.microsoft.com/dotnet/sdk:7.0 AS build
 WORKDIR /app
@@ -122,5 +121,4 @@ COPY --from=build /out .
 
 # Entry point for the application
 ENTRYPOINT ["dotnet", "YourConsoleApp.dll"]
-
-`
+``
